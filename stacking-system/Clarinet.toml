@@ -1,0 +1,11 @@
+[project]
+name = "stacking-system"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.micro-credential]
+path = "contracts/micro-credential.clar"
+depends_on = []
